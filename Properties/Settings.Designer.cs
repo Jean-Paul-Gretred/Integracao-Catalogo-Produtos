@@ -25,7 +25,7 @@ namespace IntegraçãoCatalogo.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("STRING CONNECTION BANCO LOCAL")]
+        [global::System.Configuration.DefaultSettingValueAttribute("Server=YOUR_SERVER;Database=YOUR_DATABASE;User Id=YOUR_USER;Password=YOUR_PASSWORD;TrustServerCertificate=True;")]
         public string LocalDb {
             get {
                 return ((string)(this["LocalDb"]));
@@ -37,7 +37,7 @@ namespace IntegraçãoCatalogo.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("STRING CONNECTION BANCO NUVEM")]
+        [global::System.Configuration.DefaultSettingValueAttribute("Server=YOUR_SERVER;Database=YOUR_DATABASE;User Id=YOUR_USER;Password=YOUR_PASSWORD;TrustServerCertificate=True;")]
         public string CloudDb {
             get {
                 return ((string)(this["CloudDb"]));
@@ -49,7 +49,7 @@ namespace IntegraçãoCatalogo.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("FTPHOST")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_FTP_HOST")]
         public string FtpHost {
             get {
                 return ((string)(this["FtpHost"]));
@@ -73,7 +73,7 @@ namespace IntegraçãoCatalogo.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("FTP USER")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_FTP_USER")]
         public string FtpUser {
             get {
                 return ((string)(this["FtpUser"]));
@@ -85,7 +85,7 @@ namespace IntegraçãoCatalogo.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("FTP SENHA")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_FTP_PASS")]
         public string FtpPass {
             get {
                 return ((string)(this["FtpPass"]));
@@ -97,7 +97,7 @@ namespace IntegraçãoCatalogo.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("/wwwroot/wwwroot/uploads")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_FTP_REMOTE_DIR")]
         public string FtpRemoteDir {
             get {
                 return ((string)(this["FtpRemoteDir"]));
@@ -109,7 +109,7 @@ namespace IntegraçãoCatalogo.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("\\\\sw10\\SWI2021\\FOTOS PRODUTO SW\\Fotos SW\\Fotos Produtos Reduzidas")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_FOTOS_DIR")]
         public string FotosDir {
             get {
                 return ((string)(this["FotosDir"]));
