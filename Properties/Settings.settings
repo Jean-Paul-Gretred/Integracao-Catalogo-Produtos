@@ -3,28 +3,28 @@
   <Profiles />
   <Settings>
     <Setting Name="LocalDb" Type="System.String" Scope="User">
-      <Value Profile="(Default)">STRING CONNECTION BANCO LOCAL</Value>
+      <Value Profile="(Default)">Server=YOUR_SERVER;Database=YOUR_DATABASE;User Id=YOUR_USER;Password=YOUR_PASSWORD;TrustServerCertificate=True;</Value>
     </Setting>
     <Setting Name="CloudDb" Type="System.String" Scope="User">
-      <Value Profile="(Default)">STRING CONNECTION BANCO NUVEM</Value>
+      <Value Profile="(Default)">Server=YOUR_SERVER;Database=YOUR_DATABASE;User Id=YOUR_USER;Password=YOUR_PASSWORD;TrustServerCertificate=True;</Value>
     </Setting>
     <Setting Name="FtpHost" Type="System.String" Scope="User">
-      <Value Profile="(Default)">FTPHOST</Value>
+      <Value Profile="(Default)">YOUR_FTP_HOST</Value>
     </Setting>
     <Setting Name="FtpPort" Type="System.Int32" Scope="User">
       <Value Profile="(Default)">21</Value>
     </Setting>
     <Setting Name="FtpUser" Type="System.String" Scope="User">
-      <Value Profile="(Default)">FTP USER</Value>
+      <Value Profile="(Default)">YOUR_FTP_USER</Value>
     </Setting>
     <Setting Name="FtpPass" Type="System.String" Scope="User">
-      <Value Profile="(Default)">FTP SENHA</Value>
+      <Value Profile="(Default)">YOUR_FTP_PASS</Value>
     </Setting>
     <Setting Name="FtpRemoteDir" Type="System.String" Scope="User">
-      <Value Profile="(Default)">/wwwroot/wwwroot/uploads</Value>
+      <Value Profile="(Default)">YOUR_FTP_REMOTE_DIR</Value>
     </Setting>
     <Setting Name="FotosDir" Type="System.String" Scope="User">
-      <Value Profile="(Default)">\\sw10\SWI2021\FOTOS PRODUTO SW\Fotos SW\Fotos Produtos Reduzidas</Value>
+      <Value Profile="(Default)">YOUR_FOTOS_DIR</Value>
     </Setting>
     <Setting Name="FtpMaxParallel" Type="System.Int32" Scope="User">
       <Value Profile="(Default)">1</Value>
