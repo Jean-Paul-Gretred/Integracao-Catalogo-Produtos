@@ -1,4 +1,4 @@
-# Catalog-Data-Sync
+# Integração de Catálogo de Produtos
 
 Integração desktop para sincronização de dados de catálogo entre banco local e ambiente remoto.
 
